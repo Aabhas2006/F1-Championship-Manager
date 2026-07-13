@@ -1,6 +1,6 @@
-import json
-from driver import driver
-from championship import championship
+from championship import Championship
+
+championship = Championship()
 
 print("============================")
 print("🏎️ F1 DRIVER MANAGER")
@@ -37,4 +37,31 @@ while True:
 
         championship.search_driver()
 
-    
+    elif choice == "4":
+        print("Update your FAV driver...")
+
+        championship.update_driver()
+
+    elif choice == "5":
+        print("Delete the driver...")
+
+        championship.delete_driver()
+
+    elif choice == "6":
+        print("Feature coming in updates...")
+
+    elif choice == "7":
+        print("Feature coming in updates...")
+
+    elif choice == "8":
+        print("Feature coming in updates...")
+
+    elif choice == "9":
+        print("Feature coming in updates...")
+
+    elif choice == "10":
+        print("Goodbye Race Engineer!")
+        break
+
+    else:
+        print("Invalid choice!")

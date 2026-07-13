@@ -33,33 +33,33 @@ class Championship:
 
         if not self.drivers:
             print("No drivers found!!")
-        return
+            return
 
         for driver in self.drivers:
             driver.introduce()
 
     def add_driver(self):
 
-    driver_name = input("Enter the name of the driver: ")
-    team_name = input("Enter the team name: ")
+        driver_name = input("Enter the name of the driver: ")
+        team_name = input("Enter the team name: ")
 
         try:
             number = int(input("Enter the driver number: "))
 
         except ValueError:
             print("Invalid driver number. Please enter a valid integer.")
-        return
+            return
 
         finally:
             print("Driver number validation complete.")
 
         if not Driver.is_number_valid(number):
             print("Invalid driver number.")
-        return
+            return
 
         elif Driver.number_exists(self.drivers, number):
             print("Driver number already exists.")
-        return
+            return
 
         new_driver = Driver(driver_name, team_name, number)
 
